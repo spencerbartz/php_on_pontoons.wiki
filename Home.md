@@ -1,0 +1,3 @@
+Welcome to the php_on_pontoons wiki!
+
+So I finally revived this project. I originally used it as a portfolio piece to tout my abilities but then I got a job so activity all but ceased. I was further demoralized by having had a laptop die on me in the middle of working on this before I could push a day's worth of changes. Now, I feel it's back up to where it should be and I will continue to make improvements. 
